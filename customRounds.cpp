@@ -435,7 +435,7 @@ void OnRoundStart(const char* szName, IGameEvent* pEvent, bool bDontBroadcast) {
 }
 
 void AutoRoundFunc() {
-    if (bRoundBinded || !CheckGlobalCooldown()) return;
+    if (bRoundBinded || !CheckGlobalCooldown() || autoRoundCfg == 0) return;
     bRoundBinded = true;
 
     static random_device rd;
